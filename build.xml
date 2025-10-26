@@ -1,0 +1,10 @@
+<project name="BloggingPlatform" default="deploy">
+    <property name="tomcat.webapps" value="C:/xampp/tomcat/webapps" />
+    <target name="deploy">
+        <echo>Deploying to ${tomcat.webapps}</echo>
+        <copy todir="${tomcat.webapps}/BloggingPlatform" overwrite="true">
+            <fileset dir="WebContent"/>
+            <fileset dir="build/classes"/>
+        </copy>
+    </target>
+</project>
